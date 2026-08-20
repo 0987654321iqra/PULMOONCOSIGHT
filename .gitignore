@@ -1,0 +1,24 @@
+node_modules
+artifacts/api-server/uploads/
+artifacts/api-server/outputs/
+artifacts/api-server/ml/venv311/
+artifacts/api-server/ml/env/
+artifacts/api-server/ml/scans.db
+**/__pycache__/
+*.pyc
+
+# secrets
+.env
+artifacts/pulmo-onco-scan/.env
+
+# unused/leftover model checkpoints (not loaded by the running app)
+artifacts/api-server/ml/EfficientNetB0_Fi1.h5
+artifacts/api-server/ml/EfficientNetB0_Fif1.h5
+artifacts/api-server/ml/dcswinb_stage2.h5
+artifacts/api-server/ml/dcswinb_stage2_best.pth
+artifacts/api-server/ml/dcswinb_stage2_best__2.pth
+artifacts/api-server/ml/dcswinb_stage2_best_2.pth.zip
+artifacts/api-server/ml/vit_stage2_v3_best.pth
+artifacts/api-server/ml/segmetation_attentionUnet_v2_.h5
+artifacts/api-server/ml/DCSwinB_Stage2_DOW.onnx
+artifacts/api-server/ml/DCSwinB_Stage2_DOW.onnx.data

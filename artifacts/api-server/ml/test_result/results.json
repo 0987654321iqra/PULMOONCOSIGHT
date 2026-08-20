@@ -1,0 +1,774 @@
+{
+  "total": 386,
+  "kept": 152,
+  "discarded_small": 234,
+  "errors": 0,
+  "patient_name": "IMAM YAR BAIG",
+  "patient_id": "113877104",
+  "abnormal_slices": 41,
+  "normal_slices": 0,
+  "final_prediction": "Abnormal",
+  "abnormal_percentage": 26.97,
+  "slices": [
+    {
+      "name": "IMG-0001-00001",
+      "prediction": "Abnormal",
+      "confidence": 0.9539
+    },
+    {
+      "name": "IMG-0002-00078",
+      "prediction": "Abnormal",
+      "confidence": 0.7219
+    },
+    {
+      "name": "IMG-0002-00079",
+      "prediction": "Abnormal",
+      "confidence": 0.7265
+    },
+    {
+      "name": "IMG-0002-00080",
+      "prediction": "Abnormal",
+      "confidence": 0.7511
+    },
+    {
+      "name": "IMG-0002-00081",
+      "prediction": "Abnormal",
+      "confidence": 0.7784
+    },
+    {
+      "name": "IMG-0002-00082",
+      "prediction": "Abnormal",
+      "confidence": 0.6013
+    },
+    {
+      "name": "IMG-0002-00083",
+      "prediction": "Abnormal",
+      "confidence": 0.6485
+    },
+    {
+      "name": "IMG-0002-00084",
+      "prediction": "Abnormal",
+      "confidence": 0.578
+    },
+    {
+      "name": "IMG-0002-00085",
+      "prediction": "Normal",
+      "confidence": 0.4985
+    },
+    {
+      "name": "IMG-0002-00086",
+      "prediction": "Abnormal",
+      "confidence": 0.5757
+    },
+    {
+      "name": "IMG-0002-00087",
+      "prediction": "Abnormal",
+      "confidence": 0.5121
+    },
+    {
+      "name": "IMG-0002-00088",
+      "prediction": "Abnormal",
+      "confidence": 0.5899
+    },
+    {
+      "name": "IMG-0002-00089",
+      "prediction": "Abnormal",
+      "confidence": 0.5574
+    },
+    {
+      "name": "IMG-0002-00090",
+      "prediction": "Abnormal",
+      "confidence": 0.6349
+    },
+    {
+      "name": "IMG-0002-00091",
+      "prediction": "Abnormal",
+      "confidence": 0.632
+    },
+    {
+      "name": "IMG-0002-00092",
+      "prediction": "Abnormal",
+      "confidence": 0.521
+    },
+    {
+      "name": "IMG-0002-00093",
+      "prediction": "Abnormal",
+      "confidence": 0.6142
+    },
+    {
+      "name": "IMG-0002-00094",
+      "prediction": "Abnormal",
+      "confidence": 0.6412
+    },
+    {
+      "name": "IMG-0002-00095",
+      "prediction": "Abnormal",
+      "confidence": 0.6067
+    },
+    {
+      "name": "IMG-0002-00096",
+      "prediction": "Abnormal",
+      "confidence": 0.7346
+    },
+    {
+      "name": "IMG-0002-00097",
+      "prediction": "Abnormal",
+      "confidence": 0.8255
+    },
+    {
+      "name": "IMG-0002-00098",
+      "prediction": "Abnormal",
+      "confidence": 0.7593
+    },
+    {
+      "name": "IMG-0002-00099",
+      "prediction": "Abnormal",
+      "confidence": 0.7974
+    },
+    {
+      "name": "IMG-0002-00100",
+      "prediction": "Abnormal",
+      "confidence": 0.797
+    },
+    {
+      "name": "IMG-0002-00101",
+      "prediction": "Abnormal",
+      "confidence": 0.8656
+    },
+    {
+      "name": "IMG-0002-00102",
+      "prediction": "Abnormal",
+      "confidence": 0.8299
+    },
+    {
+      "name": "IMG-0002-00103",
+      "prediction": "Abnormal",
+      "confidence": 0.8373
+    },
+    {
+      "name": "IMG-0002-00104",
+      "prediction": "Abnormal",
+      "confidence": 0.8375
+    },
+    {
+      "name": "IMG-0002-00105",
+      "prediction": "Abnormal",
+      "confidence": 0.7381
+    },
+    {
+      "name": "IMG-0002-00106",
+      "prediction": "Abnormal",
+      "confidence": 0.5824
+    },
+    {
+      "name": "IMG-0002-00107",
+      "prediction": "Normal",
+      "confidence": 0.4982
+    },
+    {
+      "name": "IMG-0002-00108",
+      "prediction": "Abnormal",
+      "confidence": 0.6278
+    },
+    {
+      "name": "IMG-0002-00109",
+      "prediction": "Abnormal",
+      "confidence": 0.6369
+    },
+    {
+      "name": "IMG-0002-00110",
+      "prediction": "Abnormal",
+      "confidence": 0.6573
+    },
+    {
+      "name": "IMG-0002-00111",
+      "prediction": "Abnormal",
+      "confidence": 0.5503
+    },
+    {
+      "name": "IMG-0002-00112",
+      "prediction": "Abnormal",
+      "confidence": 0.5235
+    },
+    {
+      "name": "IMG-0002-00113",
+      "prediction": "Abnormal",
+      "confidence": 0.5905
+    },
+    {
+      "name": "IMG-0002-00114",
+      "prediction": "Abnormal",
+      "confidence": 0.6423
+    },
+    {
+      "name": "IMG-0002-00115",
+      "prediction": "Abnormal",
+      "confidence": 0.5363
+    },
+    {
+      "name": "IMG-0002-00116",
+      "prediction": "Normal",
+      "confidence": 0.4021
+    },
+    {
+      "name": "IMG-0002-00117",
+      "prediction": "Normal",
+      "confidence": 0.4811
+    },
+    {
+      "name": "IMG-0002-00118",
+      "prediction": "Normal",
+      "confidence": 0.4546
+    },
+    {
+      "name": "IMG-0002-00119",
+      "prediction": "Abnormal",
+      "confidence": 0.5137
+    },
+    {
+      "name": "IMG-0002-00120",
+      "prediction": "Normal",
+      "confidence": 0.3976
+    },
+    {
+      "name": "IMG-0002-00121",
+      "prediction": "Normal",
+      "confidence": 0.3784
+    },
+    {
+      "name": "IMG-0002-00122",
+      "prediction": "Normal",
+      "confidence": 0.4411
+    },
+    {
+      "name": "IMG-0002-00123",
+      "prediction": "Abnormal",
+      "confidence": 0.5155
+    },
+    {
+      "name": "IMG-0002-00124",
+      "prediction": "Normal",
+      "confidence": 0.4974
+    },
+    {
+      "name": "IMG-0002-00125",
+      "prediction": "Abnormal",
+      "confidence": 0.5526
+    },
+    {
+      "name": "IMG-0002-00126",
+      "prediction": "Normal",
+      "confidence": 0.4662
+    },
+    {
+      "name": "IMG-0002-00127",
+      "prediction": "Normal",
+      "confidence": 0.376
+    },
+    {
+      "name": "IMG-0002-00128",
+      "prediction": "Normal",
+      "confidence": 0.4386
+    },
+    {
+      "name": "IMG-0002-00129",
+      "prediction": "Normal",
+      "confidence": 0.4871
+    },
+    {
+      "name": "IMG-0002-00130",
+      "prediction": "Normal",
+      "confidence": 0.3198
+    },
+    {
+      "name": "IMG-0002-00131",
+      "prediction": "Normal",
+      "confidence": 0.3336
+    },
+    {
+      "name": "IMG-0002-00132",
+      "prediction": "Normal",
+      "confidence": 0.4231
+    },
+    {
+      "name": "IMG-0002-00133",
+      "prediction": "Normal",
+      "confidence": 0.2645
+    },
+    {
+      "name": "IMG-0002-00134",
+      "prediction": "Normal",
+      "confidence": 0.1641
+    },
+    {
+      "name": "IMG-0002-00135",
+      "prediction": "Normal",
+      "confidence": 0.2482
+    },
+    {
+      "name": "IMG-0002-00136",
+      "prediction": "Normal",
+      "confidence": 0.4632
+    },
+    {
+      "name": "IMG-0002-00137",
+      "prediction": "Abnormal",
+      "confidence": 0.5854
+    },
+    {
+      "name": "IMG-0002-00138",
+      "prediction": "Abnormal",
+      "confidence": 0.7684
+    },
+    {
+      "name": "IMG-0002-00139",
+      "prediction": "Abnormal",
+      "confidence": 0.753
+    },
+    {
+      "name": "IMG-0002-00140",
+      "prediction": "Abnormal",
+      "confidence": 0.8118
+    },
+    {
+      "name": "IMG-0002-00141",
+      "prediction": "Abnormal",
+      "confidence": 0.7328
+    },
+    {
+      "name": "IMG-0002-00142",
+      "prediction": "Abnormal",
+      "confidence": 0.6969
+    },
+    {
+      "name": "IMG-0002-00143",
+      "prediction": "Abnormal",
+      "confidence": 0.6693
+    },
+    {
+      "name": "IMG-0002-00144",
+      "prediction": "Normal",
+      "confidence": 0.4757
+    },
+    {
+      "name": "IMG-0002-00145",
+      "prediction": "Normal",
+      "confidence": 0.2885
+    },
+    {
+      "name": "IMG-0002-00146",
+      "prediction": "Normal",
+      "confidence": 0.1393
+    },
+    {
+      "name": "IMG-0002-00147",
+      "prediction": "Normal",
+      "confidence": 0.227
+    },
+    {
+      "name": "IMG-0002-00148",
+      "prediction": "Normal",
+      "confidence": 0.2143
+    },
+    {
+      "name": "IMG-0002-00149",
+      "prediction": "Normal",
+      "confidence": 0.1479
+    },
+    {
+      "name": "IMG-0002-00150",
+      "prediction": "Normal",
+      "confidence": 0.123
+    },
+    {
+      "name": "IMG-0002-00151",
+      "prediction": "Normal",
+      "confidence": 0.117
+    },
+    {
+      "name": "IMG-0002-00152",
+      "prediction": "Normal",
+      "confidence": 0.2137
+    },
+    {
+      "name": "IMG-0002-00153",
+      "prediction": "Normal",
+      "confidence": 0.2805
+    },
+    {
+      "name": "IMG-0002-00154",
+      "prediction": "Normal",
+      "confidence": 0.2928
+    },
+    {
+      "name": "IMG-0002-00155",
+      "prediction": "Normal",
+      "confidence": 0.2852
+    },
+    {
+      "name": "IMG-0002-00156",
+      "prediction": "Normal",
+      "confidence": 0.3609
+    },
+    {
+      "name": "IMG-0002-00157",
+      "prediction": "Normal",
+      "confidence": 0.3871
+    },
+    {
+      "name": "IMG-0002-00158",
+      "prediction": "Normal",
+      "confidence": 0.2883
+    },
+    {
+      "name": "IMG-0002-00159",
+      "prediction": "Normal",
+      "confidence": 0.1704
+    },
+    {
+      "name": "IMG-0002-00160",
+      "prediction": "Normal",
+      "confidence": 0.2621
+    },
+    {
+      "name": "IMG-0002-00161",
+      "prediction": "Normal",
+      "confidence": 0.2702
+    },
+    {
+      "name": "IMG-0002-00162",
+      "prediction": "Normal",
+      "confidence": 0.2515
+    },
+    {
+      "name": "IMG-0002-00163",
+      "prediction": "Normal",
+      "confidence": 0.1998
+    },
+    {
+      "name": "IMG-0002-00164",
+      "prediction": "Normal",
+      "confidence": 0.227
+    },
+    {
+      "name": "IMG-0002-00165",
+      "prediction": "Normal",
+      "confidence": 0.3039
+    },
+    {
+      "name": "IMG-0002-00166",
+      "prediction": "Normal",
+      "confidence": 0.2652
+    },
+    {
+      "name": "IMG-0002-00167",
+      "prediction": "Normal",
+      "confidence": 0.2651
+    },
+    {
+      "name": "IMG-0002-00168",
+      "prediction": "Normal",
+      "confidence": 0.2941
+    },
+    {
+      "name": "IMG-0002-00169",
+      "prediction": "Normal",
+      "confidence": 0.2211
+    },
+    {
+      "name": "IMG-0002-00170",
+      "prediction": "Normal",
+      "confidence": 0.2165
+    },
+    {
+      "name": "IMG-0002-00171",
+      "prediction": "Normal",
+      "confidence": 0.1505
+    },
+    {
+      "name": "IMG-0002-00172",
+      "prediction": "Normal",
+      "confidence": 0.1645
+    },
+    {
+      "name": "IMG-0002-00173",
+      "prediction": "Normal",
+      "confidence": 0.132
+    },
+    {
+      "name": "IMG-0002-00174",
+      "prediction": "Normal",
+      "confidence": 0.1541
+    },
+    {
+      "name": "IMG-0002-00175",
+      "prediction": "Normal",
+      "confidence": 0.163
+    },
+    {
+      "name": "IMG-0002-00176",
+      "prediction": "Normal",
+      "confidence": 0.2616
+    },
+    {
+      "name": "IMG-0002-00177",
+      "prediction": "Normal",
+      "confidence": 0.2657
+    },
+    {
+      "name": "IMG-0002-00178",
+      "prediction": "Normal",
+      "confidence": 0.3182
+    },
+    {
+      "name": "IMG-0002-00179",
+      "prediction": "Normal",
+      "confidence": 0.25
+    },
+    {
+      "name": "IMG-0002-00180",
+      "prediction": "Normal",
+      "confidence": 0.3645
+    },
+    {
+      "name": "IMG-0002-00181",
+      "prediction": "Normal",
+      "confidence": 0.3133
+    },
+    {
+      "name": "IMG-0002-00182",
+      "prediction": "Normal",
+      "confidence": 0.4411
+    },
+    {
+      "name": "IMG-0002-00183",
+      "prediction": "Normal",
+      "confidence": 0.4171
+    },
+    {
+      "name": "IMG-0002-00184",
+      "prediction": "Normal",
+      "confidence": 0.2606
+    },
+    {
+      "name": "IMG-0002-00185",
+      "prediction": "Normal",
+      "confidence": 0.2562
+    },
+    {
+      "name": "IMG-0002-00186",
+      "prediction": "Normal",
+      "confidence": 0.2891
+    },
+    {
+      "name": "IMG-0002-00187",
+      "prediction": "Normal",
+      "confidence": 0.2382
+    },
+    {
+      "name": "IMG-0002-00188",
+      "prediction": "Normal",
+      "confidence": 0.2811
+    },
+    {
+      "name": "IMG-0002-00189",
+      "prediction": "Normal",
+      "confidence": 0.3709
+    },
+    {
+      "name": "IMG-0002-00190",
+      "prediction": "Normal",
+      "confidence": 0.3222
+    },
+    {
+      "name": "IMG-0002-00191",
+      "prediction": "Normal",
+      "confidence": 0.3683
+    },
+    {
+      "name": "IMG-0002-00192",
+      "prediction": "Normal",
+      "confidence": 0.2189
+    },
+    {
+      "name": "IMG-0002-00193",
+      "prediction": "Normal",
+      "confidence": 0.2599
+    },
+    {
+      "name": "IMG-0002-00194",
+      "prediction": "Normal",
+      "confidence": 0.3111
+    },
+    {
+      "name": "IMG-0002-00195",
+      "prediction": "Normal",
+      "confidence": 0.3529
+    },
+    {
+      "name": "IMG-0002-00196",
+      "prediction": "Normal",
+      "confidence": 0.3192
+    },
+    {
+      "name": "IMG-0002-00197",
+      "prediction": "Normal",
+      "confidence": 0.3545
+    },
+    {
+      "name": "IMG-0002-00198",
+      "prediction": "Normal",
+      "confidence": 0.3191
+    },
+    {
+      "name": "IMG-0002-00199",
+      "prediction": "Normal",
+      "confidence": 0.2868
+    },
+    {
+      "name": "IMG-0002-00200",
+      "prediction": "Normal",
+      "confidence": 0.3074
+    },
+    {
+      "name": "IMG-0002-00201",
+      "prediction": "Normal",
+      "confidence": 0.2857
+    },
+    {
+      "name": "IMG-0002-00202",
+      "prediction": "Normal",
+      "confidence": 0.2754
+    },
+    {
+      "name": "IMG-0002-00203",
+      "prediction": "Normal",
+      "confidence": 0.2973
+    },
+    {
+      "name": "IMG-0002-00204",
+      "prediction": "Normal",
+      "confidence": 0.2317
+    },
+    {
+      "name": "IMG-0002-00205",
+      "prediction": "Normal",
+      "confidence": 0.2218
+    },
+    {
+      "name": "IMG-0002-00206",
+      "prediction": "Normal",
+      "confidence": 0.2618
+    },
+    {
+      "name": "IMG-0002-00207",
+      "prediction": "Normal",
+      "confidence": 0.249
+    },
+    {
+      "name": "IMG-0002-00208",
+      "prediction": "Normal",
+      "confidence": 0.3183
+    },
+    {
+      "name": "IMG-0002-00209",
+      "prediction": "Normal",
+      "confidence": 0.3542
+    },
+    {
+      "name": "IMG-0002-00210",
+      "prediction": "Normal",
+      "confidence": 0.4422
+    },
+    {
+      "name": "IMG-0002-00211",
+      "prediction": "Normal",
+      "confidence": 0.3894
+    },
+    {
+      "name": "IMG-0002-00212",
+      "prediction": "Normal",
+      "confidence": 0.3313
+    },
+    {
+      "name": "IMG-0002-00213",
+      "prediction": "Normal",
+      "confidence": 0.2434
+    },
+    {
+      "name": "IMG-0002-00214",
+      "prediction": "Normal",
+      "confidence": 0.2591
+    },
+    {
+      "name": "IMG-0002-00215",
+      "prediction": "Normal",
+      "confidence": 0.259
+    },
+    {
+      "name": "IMG-0002-00216",
+      "prediction": "Normal",
+      "confidence": 0.2211
+    },
+    {
+      "name": "IMG-0002-00217",
+      "prediction": "Normal",
+      "confidence": 0.189
+    },
+    {
+      "name": "IMG-0002-00218",
+      "prediction": "Normal",
+      "confidence": 0.1987
+    },
+    {
+      "name": "IMG-0002-00219",
+      "prediction": "Normal",
+      "confidence": 0.1759
+    },
+    {
+      "name": "IMG-0002-00220",
+      "prediction": "Normal",
+      "confidence": 0.1234
+    },
+    {
+      "name": "IMG-0002-00221",
+      "prediction": "Normal",
+      "confidence": 0.1119
+    },
+    {
+      "name": "IMG-0002-00222",
+      "prediction": "Normal",
+      "confidence": 0.1181
+    },
+    {
+      "name": "IMG-0002-00223",
+      "prediction": "Normal",
+      "confidence": 0.1156
+    },
+    {
+      "name": "IMG-0002-00224",
+      "prediction": "Normal",
+      "confidence": 0.1077
+    },
+    {
+      "name": "IMG-0002-00225",
+      "prediction": "Normal",
+      "confidence": 0.1143
+    },
+    {
+      "name": "IMG-0002-00226",
+      "prediction": "Normal",
+      "confidence": 0.1048
+    },
+    {
+      "name": "IMG-0002-00227",
+      "prediction": "Normal",
+      "confidence": 0.1269
+    },
+    {
+      "name": "IMG-0002-00228",
+      "prediction": "Normal",
+      "confidence": 0.1319
+    }
+  ]
+}

@@ -1,0 +1,674 @@
+{
+  "total": 362,
+  "kept": 110,
+  "discarded_small": 252,
+  "errors": 0,
+  "patient_name": "BIBI SHAZIA",
+  "patient_id": "117499575",
+  "abnormal_slices": 106,
+  "normal_slices": 0,
+  "final_prediction": "Abnormal",
+  "abnormal_percentage": 96.36,
+  "slices": [
+    {
+      "name": "IMG-0001-00001",
+      "prediction": "Abnormal",
+      "confidence": 0.8478,
+      "image_path": "slices\\IMG-0001-00001_Abnormal_0.85.png"
+    },
+    {
+      "name": "IMG-0002-00056",
+      "prediction": "Abnormal",
+      "confidence": 0.8034,
+      "image_path": "slices\\IMG-0002-00056_Abnormal_0.8.png"
+    },
+    {
+      "name": "IMG-0002-00057",
+      "prediction": "Abnormal",
+      "confidence": 0.8014,
+      "image_path": "slices\\IMG-0002-00057_Abnormal_0.8.png"
+    },
+    {
+      "name": "IMG-0002-00058",
+      "prediction": "Abnormal",
+      "confidence": 0.8069,
+      "image_path": "slices\\IMG-0002-00058_Abnormal_0.81.png"
+    },
+    {
+      "name": "IMG-0002-00059",
+      "prediction": "Abnormal",
+      "confidence": 0.857,
+      "image_path": "slices\\IMG-0002-00059_Abnormal_0.86.png"
+    },
+    {
+      "name": "IMG-0002-00060",
+      "prediction": "Abnormal",
+      "confidence": 0.8709,
+      "image_path": "slices\\IMG-0002-00060_Abnormal_0.87.png"
+    },
+    {
+      "name": "IMG-0002-00061",
+      "prediction": "Abnormal",
+      "confidence": 0.8688,
+      "image_path": "slices\\IMG-0002-00061_Abnormal_0.87.png"
+    },
+    {
+      "name": "IMG-0002-00062",
+      "prediction": "Abnormal",
+      "confidence": 0.8543,
+      "image_path": "slices\\IMG-0002-00062_Abnormal_0.85.png"
+    },
+    {
+      "name": "IMG-0002-00063",
+      "prediction": "Abnormal",
+      "confidence": 0.7803,
+      "image_path": "slices\\IMG-0002-00063_Abnormal_0.78.png"
+    },
+    {
+      "name": "IMG-0002-00064",
+      "prediction": "Abnormal",
+      "confidence": 0.8001,
+      "image_path": "slices\\IMG-0002-00064_Abnormal_0.8.png"
+    },
+    {
+      "name": "IMG-0002-00065",
+      "prediction": "Abnormal",
+      "confidence": 0.8267,
+      "image_path": "slices\\IMG-0002-00065_Abnormal_0.83.png"
+    },
+    {
+      "name": "IMG-0002-00066",
+      "prediction": "Abnormal",
+      "confidence": 0.8793,
+      "image_path": "slices\\IMG-0002-00066_Abnormal_0.88.png"
+    },
+    {
+      "name": "IMG-0002-00067",
+      "prediction": "Abnormal",
+      "confidence": 0.9139,
+      "image_path": "slices\\IMG-0002-00067_Abnormal_0.91.png"
+    },
+    {
+      "name": "IMG-0002-00068",
+      "prediction": "Abnormal",
+      "confidence": 0.9267,
+      "image_path": "slices\\IMG-0002-00068_Abnormal_0.93.png"
+    },
+    {
+      "name": "IMG-0002-00069",
+      "prediction": "Abnormal",
+      "confidence": 0.8913,
+      "image_path": "slices\\IMG-0002-00069_Abnormal_0.89.png"
+    },
+    {
+      "name": "IMG-0002-00070",
+      "prediction": "Abnormal",
+      "confidence": 0.8976,
+      "image_path": "slices\\IMG-0002-00070_Abnormal_0.9.png"
+    },
+    {
+      "name": "IMG-0002-00071",
+      "prediction": "Abnormal",
+      "confidence": 0.8763,
+      "image_path": "slices\\IMG-0002-00071_Abnormal_0.88.png"
+    },
+    {
+      "name": "IMG-0002-00072",
+      "prediction": "Abnormal",
+      "confidence": 0.9165,
+      "image_path": "slices\\IMG-0002-00072_Abnormal_0.92.png"
+    },
+    {
+      "name": "IMG-0002-00073",
+      "prediction": "Abnormal",
+      "confidence": 0.919,
+      "image_path": "slices\\IMG-0002-00073_Abnormal_0.92.png"
+    },
+    {
+      "name": "IMG-0002-00074",
+      "prediction": "Abnormal",
+      "confidence": 0.9428,
+      "image_path": "slices\\IMG-0002-00074_Abnormal_0.94.png"
+    },
+    {
+      "name": "IMG-0002-00075",
+      "prediction": "Abnormal",
+      "confidence": 0.9233,
+      "image_path": "slices\\IMG-0002-00075_Abnormal_0.92.png"
+    },
+    {
+      "name": "IMG-0002-00076",
+      "prediction": "Abnormal",
+      "confidence": 0.9373,
+      "image_path": "slices\\IMG-0002-00076_Abnormal_0.94.png"
+    },
+    {
+      "name": "IMG-0002-00077",
+      "prediction": "Abnormal",
+      "confidence": 0.9352,
+      "image_path": "slices\\IMG-0002-00077_Abnormal_0.94.png"
+    },
+    {
+      "name": "IMG-0002-00078",
+      "prediction": "Abnormal",
+      "confidence": 0.8821,
+      "image_path": "slices\\IMG-0002-00078_Abnormal_0.88.png"
+    },
+    {
+      "name": "IMG-0002-00079",
+      "prediction": "Abnormal",
+      "confidence": 0.81,
+      "image_path": "slices\\IMG-0002-00079_Abnormal_0.81.png"
+    },
+    {
+      "name": "IMG-0002-00080",
+      "prediction": "Abnormal",
+      "confidence": 0.7687,
+      "image_path": "slices\\IMG-0002-00080_Abnormal_0.77.png"
+    },
+    {
+      "name": "IMG-0002-00081",
+      "prediction": "Abnormal",
+      "confidence": 0.8846,
+      "image_path": "slices\\IMG-0002-00081_Abnormal_0.88.png"
+    },
+    {
+      "name": "IMG-0002-00082",
+      "prediction": "Abnormal",
+      "confidence": 0.9408,
+      "image_path": "slices\\IMG-0002-00082_Abnormal_0.94.png"
+    },
+    {
+      "name": "IMG-0002-00083",
+      "prediction": "Abnormal",
+      "confidence": 0.9497,
+      "image_path": "slices\\IMG-0002-00083_Abnormal_0.95.png"
+    },
+    {
+      "name": "IMG-0002-00084",
+      "prediction": "Abnormal",
+      "confidence": 0.8925,
+      "image_path": "slices\\IMG-0002-00084_Abnormal_0.89.png"
+    },
+    {
+      "name": "IMG-0002-00085",
+      "prediction": "Abnormal",
+      "confidence": 0.8586,
+      "image_path": "slices\\IMG-0002-00085_Abnormal_0.86.png"
+    },
+    {
+      "name": "IMG-0002-00086",
+      "prediction": "Abnormal",
+      "confidence": 0.8447,
+      "image_path": "slices\\IMG-0002-00086_Abnormal_0.84.png"
+    },
+    {
+      "name": "IMG-0002-00087",
+      "prediction": "Abnormal",
+      "confidence": 0.7604,
+      "image_path": "slices\\IMG-0002-00087_Abnormal_0.76.png"
+    },
+    {
+      "name": "IMG-0002-00088",
+      "prediction": "Abnormal",
+      "confidence": 0.842,
+      "image_path": "slices\\IMG-0002-00088_Abnormal_0.84.png"
+    },
+    {
+      "name": "IMG-0002-00089",
+      "prediction": "Abnormal",
+      "confidence": 0.8856,
+      "image_path": "slices\\IMG-0002-00089_Abnormal_0.89.png"
+    },
+    {
+      "name": "IMG-0002-00090",
+      "prediction": "Abnormal",
+      "confidence": 0.9274,
+      "image_path": "slices\\IMG-0002-00090_Abnormal_0.93.png"
+    },
+    {
+      "name": "IMG-0002-00091",
+      "prediction": "Abnormal",
+      "confidence": 0.9484,
+      "image_path": "slices\\IMG-0002-00091_Abnormal_0.95.png"
+    },
+    {
+      "name": "IMG-0002-00092",
+      "prediction": "Abnormal",
+      "confidence": 0.9332,
+      "image_path": "slices\\IMG-0002-00092_Abnormal_0.93.png"
+    },
+    {
+      "name": "IMG-0002-00093",
+      "prediction": "Abnormal",
+      "confidence": 0.9172,
+      "image_path": "slices\\IMG-0002-00093_Abnormal_0.92.png"
+    },
+    {
+      "name": "IMG-0002-00094",
+      "prediction": "Abnormal",
+      "confidence": 0.8909,
+      "image_path": "slices\\IMG-0002-00094_Abnormal_0.89.png"
+    },
+    {
+      "name": "IMG-0002-00095",
+      "prediction": "Abnormal",
+      "confidence": 0.8092,
+      "image_path": "slices\\IMG-0002-00095_Abnormal_0.81.png"
+    },
+    {
+      "name": "IMG-0002-00096",
+      "prediction": "Abnormal",
+      "confidence": 0.7654,
+      "image_path": "slices\\IMG-0002-00096_Abnormal_0.77.png"
+    },
+    {
+      "name": "IMG-0002-00097",
+      "prediction": "Abnormal",
+      "confidence": 0.9114,
+      "image_path": "slices\\IMG-0002-00097_Abnormal_0.91.png"
+    },
+    {
+      "name": "IMG-0002-00098",
+      "prediction": "Abnormal",
+      "confidence": 0.8658,
+      "image_path": "slices\\IMG-0002-00098_Abnormal_0.87.png"
+    },
+    {
+      "name": "IMG-0002-00099",
+      "prediction": "Abnormal",
+      "confidence": 0.8015,
+      "image_path": "slices\\IMG-0002-00099_Abnormal_0.8.png"
+    },
+    {
+      "name": "IMG-0002-00100",
+      "prediction": "Abnormal",
+      "confidence": 0.7462,
+      "image_path": "slices\\IMG-0002-00100_Abnormal_0.75.png"
+    },
+    {
+      "name": "IMG-0002-00101",
+      "prediction": "Abnormal",
+      "confidence": 0.7704,
+      "image_path": "slices\\IMG-0002-00101_Abnormal_0.77.png"
+    },
+    {
+      "name": "IMG-0002-00102",
+      "prediction": "Abnormal",
+      "confidence": 0.7042,
+      "image_path": "slices\\IMG-0002-00102_Abnormal_0.7.png"
+    },
+    {
+      "name": "IMG-0002-00103",
+      "prediction": "Abnormal",
+      "confidence": 0.7479,
+      "image_path": "slices\\IMG-0002-00103_Abnormal_0.75.png"
+    },
+    {
+      "name": "IMG-0002-00104",
+      "prediction": "Abnormal",
+      "confidence": 0.7206,
+      "image_path": "slices\\IMG-0002-00104_Abnormal_0.72.png"
+    },
+    {
+      "name": "IMG-0002-00105",
+      "prediction": "Abnormal",
+      "confidence": 0.7507,
+      "image_path": "slices\\IMG-0002-00105_Abnormal_0.75.png"
+    },
+    {
+      "name": "IMG-0002-00106",
+      "prediction": "Abnormal",
+      "confidence": 0.9021,
+      "image_path": "slices\\IMG-0002-00106_Abnormal_0.9.png"
+    },
+    {
+      "name": "IMG-0002-00107",
+      "prediction": "Abnormal",
+      "confidence": 0.8722,
+      "image_path": "slices\\IMG-0002-00107_Abnormal_0.87.png"
+    },
+    {
+      "name": "IMG-0002-00108",
+      "prediction": "Abnormal",
+      "confidence": 0.6914,
+      "image_path": "slices\\IMG-0002-00108_Abnormal_0.69.png"
+    },
+    {
+      "name": "IMG-0002-00109",
+      "prediction": "Abnormal",
+      "confidence": 0.7338,
+      "image_path": "slices\\IMG-0002-00109_Abnormal_0.73.png"
+    },
+    {
+      "name": "IMG-0002-00110",
+      "prediction": "Abnormal",
+      "confidence": 0.7556,
+      "image_path": "slices\\IMG-0002-00110_Abnormal_0.76.png"
+    },
+    {
+      "name": "IMG-0002-00111",
+      "prediction": "Abnormal",
+      "confidence": 0.7257,
+      "image_path": "slices\\IMG-0002-00111_Abnormal_0.73.png"
+    },
+    {
+      "name": "IMG-0002-00112",
+      "prediction": "Abnormal",
+      "confidence": 0.774,
+      "image_path": "slices\\IMG-0002-00112_Abnormal_0.77.png"
+    },
+    {
+      "name": "IMG-0002-00113",
+      "prediction": "Abnormal",
+      "confidence": 0.7896,
+      "image_path": "slices\\IMG-0002-00113_Abnormal_0.79.png"
+    },
+    {
+      "name": "IMG-0002-00114",
+      "prediction": "Abnormal",
+      "confidence": 0.7229,
+      "image_path": "slices\\IMG-0002-00114_Abnormal_0.72.png"
+    },
+    {
+      "name": "IMG-0002-00115",
+      "prediction": "Abnormal",
+      "confidence": 0.7942,
+      "image_path": "slices\\IMG-0002-00115_Abnormal_0.79.png"
+    },
+    {
+      "name": "IMG-0002-00116",
+      "prediction": "Abnormal",
+      "confidence": 0.6287,
+      "image_path": "slices\\IMG-0002-00116_Abnormal_0.63.png"
+    },
+    {
+      "name": "IMG-0002-00117",
+      "prediction": "Abnormal",
+      "confidence": 0.6327,
+      "image_path": "slices\\IMG-0002-00117_Abnormal_0.63.png"
+    },
+    {
+      "name": "IMG-0002-00118",
+      "prediction": "Abnormal",
+      "confidence": 0.7777,
+      "image_path": "slices\\IMG-0002-00118_Abnormal_0.78.png"
+    },
+    {
+      "name": "IMG-0002-00119",
+      "prediction": "Abnormal",
+      "confidence": 0.6229,
+      "image_path": "slices\\IMG-0002-00119_Abnormal_0.62.png"
+    },
+    {
+      "name": "IMG-0002-00120",
+      "prediction": "Normal",
+      "confidence": 0.4204,
+      "image_path": "slices\\IMG-0002-00120_Normal_0.42.png"
+    },
+    {
+      "name": "IMG-0002-00121",
+      "prediction": "Normal",
+      "confidence": 0.3062,
+      "image_path": "slices\\IMG-0002-00121_Normal_0.31.png"
+    },
+    {
+      "name": "IMG-0002-00122",
+      "prediction": "Normal",
+      "confidence": 0.4559,
+      "image_path": "slices\\IMG-0002-00122_Normal_0.46.png"
+    },
+    {
+      "name": "IMG-0002-00123",
+      "prediction": "Abnormal",
+      "confidence": 0.5476,
+      "image_path": "slices\\IMG-0002-00123_Abnormal_0.55.png"
+    },
+    {
+      "name": "IMG-0002-00124",
+      "prediction": "Abnormal",
+      "confidence": 0.6915,
+      "image_path": "slices\\IMG-0002-00124_Abnormal_0.69.png"
+    },
+    {
+      "name": "IMG-0002-00125",
+      "prediction": "Abnormal",
+      "confidence": 0.7239,
+      "image_path": "slices\\IMG-0002-00125_Abnormal_0.72.png"
+    },
+    {
+      "name": "IMG-0002-00126",
+      "prediction": "Abnormal",
+      "confidence": 0.6741,
+      "image_path": "slices\\IMG-0002-00126_Abnormal_0.67.png"
+    },
+    {
+      "name": "IMG-0002-00127",
+      "prediction": "Abnormal",
+      "confidence": 0.7059,
+      "image_path": "slices\\IMG-0002-00127_Abnormal_0.71.png"
+    },
+    {
+      "name": "IMG-0002-00128",
+      "prediction": "Abnormal",
+      "confidence": 0.7312,
+      "image_path": "slices\\IMG-0002-00128_Abnormal_0.73.png"
+    },
+    {
+      "name": "IMG-0002-00129",
+      "prediction": "Abnormal",
+      "confidence": 0.6971,
+      "image_path": "slices\\IMG-0002-00129_Abnormal_0.7.png"
+    },
+    {
+      "name": "IMG-0002-00130",
+      "prediction": "Abnormal",
+      "confidence": 0.7444,
+      "image_path": "slices\\IMG-0002-00130_Abnormal_0.74.png"
+    },
+    {
+      "name": "IMG-0002-00131",
+      "prediction": "Abnormal",
+      "confidence": 0.6757,
+      "image_path": "slices\\IMG-0002-00131_Abnormal_0.68.png"
+    },
+    {
+      "name": "IMG-0002-00132",
+      "prediction": "Abnormal",
+      "confidence": 0.6106,
+      "image_path": "slices\\IMG-0002-00132_Abnormal_0.61.png"
+    },
+    {
+      "name": "IMG-0002-00133",
+      "prediction": "Abnormal",
+      "confidence": 0.7683,
+      "image_path": "slices\\IMG-0002-00133_Abnormal_0.77.png"
+    },
+    {
+      "name": "IMG-0002-00134",
+      "prediction": "Abnormal",
+      "confidence": 0.8581,
+      "image_path": "slices\\IMG-0002-00134_Abnormal_0.86.png"
+    },
+    {
+      "name": "IMG-0002-00135",
+      "prediction": "Abnormal",
+      "confidence": 0.7878,
+      "image_path": "slices\\IMG-0002-00135_Abnormal_0.79.png"
+    },
+    {
+      "name": "IMG-0002-00136",
+      "prediction": "Abnormal",
+      "confidence": 0.747,
+      "image_path": "slices\\IMG-0002-00136_Abnormal_0.75.png"
+    },
+    {
+      "name": "IMG-0002-00137",
+      "prediction": "Abnormal",
+      "confidence": 0.7802,
+      "image_path": "slices\\IMG-0002-00137_Abnormal_0.78.png"
+    },
+    {
+      "name": "IMG-0002-00138",
+      "prediction": "Abnormal",
+      "confidence": 0.7901,
+      "image_path": "slices\\IMG-0002-00138_Abnormal_0.79.png"
+    },
+    {
+      "name": "IMG-0002-00139",
+      "prediction": "Abnormal",
+      "confidence": 0.8222,
+      "image_path": "slices\\IMG-0002-00139_Abnormal_0.82.png"
+    },
+    {
+      "name": "IMG-0002-00140",
+      "prediction": "Abnormal",
+      "confidence": 0.8332,
+      "image_path": "slices\\IMG-0002-00140_Abnormal_0.83.png"
+    },
+    {
+      "name": "IMG-0002-00141",
+      "prediction": "Abnormal",
+      "confidence": 0.9073,
+      "image_path": "slices\\IMG-0002-00141_Abnormal_0.91.png"
+    },
+    {
+      "name": "IMG-0002-00142",
+      "prediction": "Abnormal",
+      "confidence": 0.8717,
+      "image_path": "slices\\IMG-0002-00142_Abnormal_0.87.png"
+    },
+    {
+      "name": "IMG-0002-00143",
+      "prediction": "Abnormal",
+      "confidence": 0.8765,
+      "image_path": "slices\\IMG-0002-00143_Abnormal_0.88.png"
+    },
+    {
+      "name": "IMG-0002-00144",
+      "prediction": "Abnormal",
+      "confidence": 0.7893,
+      "image_path": "slices\\IMG-0002-00144_Abnormal_0.79.png"
+    },
+    {
+      "name": "IMG-0002-00145",
+      "prediction": "Abnormal",
+      "confidence": 0.9308,
+      "image_path": "slices\\IMG-0002-00145_Abnormal_0.93.png"
+    },
+    {
+      "name": "IMG-0002-00146",
+      "prediction": "Abnormal",
+      "confidence": 0.9372,
+      "image_path": "slices\\IMG-0002-00146_Abnormal_0.94.png"
+    },
+    {
+      "name": "IMG-0002-00147",
+      "prediction": "Abnormal",
+      "confidence": 0.9285,
+      "image_path": "slices\\IMG-0002-00147_Abnormal_0.93.png"
+    },
+    {
+      "name": "IMG-0002-00148",
+      "prediction": "Abnormal",
+      "confidence": 0.8694,
+      "image_path": "slices\\IMG-0002-00148_Abnormal_0.87.png"
+    },
+    {
+      "name": "IMG-0002-00149",
+      "prediction": "Abnormal",
+      "confidence": 0.859,
+      "image_path": "slices\\IMG-0002-00149_Abnormal_0.86.png"
+    },
+    {
+      "name": "IMG-0002-00150",
+      "prediction": "Abnormal",
+      "confidence": 0.9411,
+      "image_path": "slices\\IMG-0002-00150_Abnormal_0.94.png"
+    },
+    {
+      "name": "IMG-0002-00151",
+      "prediction": "Abnormal",
+      "confidence": 0.9567,
+      "image_path": "slices\\IMG-0002-00151_Abnormal_0.96.png"
+    },
+    {
+      "name": "IMG-0002-00152",
+      "prediction": "Abnormal",
+      "confidence": 0.9509,
+      "image_path": "slices\\IMG-0002-00152_Abnormal_0.95.png"
+    },
+    {
+      "name": "IMG-0002-00153",
+      "prediction": "Abnormal",
+      "confidence": 0.9555,
+      "image_path": "slices\\IMG-0002-00153_Abnormal_0.96.png"
+    },
+    {
+      "name": "IMG-0002-00154",
+      "prediction": "Abnormal",
+      "confidence": 0.9551,
+      "image_path": "slices\\IMG-0002-00154_Abnormal_0.96.png"
+    },
+    {
+      "name": "IMG-0002-00155",
+      "prediction": "Abnormal",
+      "confidence": 0.9549,
+      "image_path": "slices\\IMG-0002-00155_Abnormal_0.95.png"
+    },
+    {
+      "name": "IMG-0002-00156",
+      "prediction": "Abnormal",
+      "confidence": 0.9619,
+      "image_path": "slices\\IMG-0002-00156_Abnormal_0.96.png"
+    },
+    {
+      "name": "IMG-0002-00157",
+      "prediction": "Abnormal",
+      "confidence": 0.9348,
+      "image_path": "slices\\IMG-0002-00157_Abnormal_0.93.png"
+    },
+    {
+      "name": "IMG-0002-00158",
+      "prediction": "Abnormal",
+      "confidence": 0.9536,
+      "image_path": "slices\\IMG-0002-00158_Abnormal_0.95.png"
+    },
+    {
+      "name": "IMG-0002-00159",
+      "prediction": "Abnormal",
+      "confidence": 0.9311,
+      "image_path": "slices\\IMG-0002-00159_Abnormal_0.93.png"
+    },
+    {
+      "name": "IMG-0002-00160",
+      "prediction": "Abnormal",
+      "confidence": 0.8837,
+      "image_path": "slices\\IMG-0002-00160_Abnormal_0.88.png"
+    },
+    {
+      "name": "IMG-0002-00161",
+      "prediction": "Abnormal",
+      "confidence": 0.8993,
+      "image_path": "slices\\IMG-0002-00161_Abnormal_0.9.png"
+    },
+    {
+      "name": "IMG-0002-00162",
+      "prediction": "Abnormal",
+      "confidence": 0.9043,
+      "image_path": "slices\\IMG-0002-00162_Abnormal_0.9.png"
+    },
+    {
+      "name": "IMG-0002-00163",
+      "prediction": "Abnormal",
+      "confidence": 0.8558,
+      "image_path": "slices\\IMG-0002-00163_Abnormal_0.86.png"
+    },
+    {
+      "name": "IMG-0002-00164",
+      "prediction": "Abnormal",
+      "confidence": 0.8145,
+      "image_path": "slices\\IMG-0002-00164_Abnormal_0.81.png"
+    }
+  ]
+}
