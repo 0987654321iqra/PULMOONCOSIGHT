@@ -1,4 +1,8 @@
 
+
+https://github.com/user-attachments/assets/907d6432-7755-4581-b445-2c928e949c4a
+
+
 # PulmoOncoScan — Windows Setup Guide
 
 ## Requirements
