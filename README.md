@@ -62,3 +62,13 @@ Then open: **http://localhost:3000**
 
 ## Disclaimer
 For research use only. Not for clinical diagnosis.
+
+
+## Project Documentation & Demo
+
+### Thesis Report
+[View / Download PulmoOncoSight Thesis Report (PDF)](THESIS%20REPORT.pdf)
+
+### Project Demo Video
+[Watch the PulmoOncoSight Demo](https://github.com/user-attachments/assets/907d6432-7755-4581-b445-2c928e949c4a)
+
